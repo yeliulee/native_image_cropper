@@ -1,5 +1,8 @@
 name: native_image_cropper_ohos
-description: "A new Flutter plugin project."
+description: This is the OHOS implementation of the native_image_cropper plugin.
+repository: https://gitcode.com/oh-flutter/native_image_cropper/tree/ohos_v0.6.0/native_image_cropper_ohos
+homepage: https://pub.dev/publishers/cosee.biz/packages
+issue_tracker: https://gitcode.com/oh-flutter/native_image_cropper/issues
 version: 0.1.0
 
 environment:
