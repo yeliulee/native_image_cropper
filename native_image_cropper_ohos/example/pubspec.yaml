@@ -1,0 +1,33 @@
+name: native_image_cropper_ohos_example
+description: "Demonstrates how to use the native_image_cropper_ohos plugin."
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+
+  native_image_cropper_ohos:
+    path: ../
+  image_gallery_saver:
+    git:
+      url: https://gitcode.com/openharmony-sig/flutter_image_gallery_saver.git
+      ref: f61be7fe7f68cc5e97b8766cd9a06f264b847dad
+  path_provider:
+    git:
+      url: https://gitcode.com/openharmony-sig/flutter_packages.git
+      ref: 1b74318ae8207ab4d7ecdb8ef163e44e3f35f6c0
+      path: packages/path_provider/path_provider
+
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sail-boat.png

@@ -1,0 +1,10 @@
+{
+  "module": {
+    "name": "native_image_cropper_ohos",
+    "type": "har",
+    "deviceTypes": [
+      "default",
+      "tablet"
+    ]
+  }
+}
